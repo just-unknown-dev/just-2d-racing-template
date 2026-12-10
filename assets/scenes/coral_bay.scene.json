@@ -1,0 +1,6407 @@
+{
+  "version": 11,
+  "name": "coral_bay",
+  "mode": "2d",
+  "entities": [
+    {
+      "name": "Track",
+      "parentName": null,
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceTrack2DComponent",
+          "fields": {
+            "laps": 3,
+            "trackName": "Coral Bay",
+            "halfWidth": 96.0,
+            "offRoadDrag": 0.9,
+            "unitsPerMetre": 16.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Track Art",
+      "parentName": null,
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "background",
+            "layer": -200,
+            "zOrder": 0,
+            "mapLayer": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Art 0_0",
+      "parentName": "Track Art",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 481.5,
+              "y": 481.5,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 3.0,
+              "y": 3.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/track/track_0_0.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "background",
+            "layer": -200,
+            "zOrder": 0,
+            "mapLayer": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Art 1_0",
+      "parentName": "Track Art",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1440.0,
+              "y": 481.5,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 3.0,
+              "y": 3.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/track/track_1_0.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "background",
+            "layer": -200,
+            "zOrder": 0,
+            "mapLayer": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Art 2_0",
+      "parentName": "Track Art",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2400.0,
+              "y": 481.5,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 3.0,
+              "y": 3.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/track/track_2_0.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "background",
+            "layer": -200,
+            "zOrder": 0,
+            "mapLayer": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Art 3_0",
+      "parentName": "Track Art",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 3360.0,
+              "y": 481.5,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 3.0,
+              "y": 3.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/track/track_3_0.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "background",
+            "layer": -200,
+            "zOrder": 0,
+            "mapLayer": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Art 4_0",
+      "parentName": "Track Art",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 4318.5,
+              "y": 481.5,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 3.0,
+              "y": 3.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/track/track_4_0.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "background",
+            "layer": -200,
+            "zOrder": 0,
+            "mapLayer": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Art 0_1",
+      "parentName": "Track Art",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 481.5,
+              "y": 1440.0,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 3.0,
+              "y": 3.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/track/track_0_1.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "background",
+            "layer": -200,
+            "zOrder": 0,
+            "mapLayer": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Art 1_1",
+      "parentName": "Track Art",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1440.0,
+              "y": 1440.0,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 3.0,
+              "y": 3.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/track/track_1_1.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "background",
+            "layer": -200,
+            "zOrder": 0,
+            "mapLayer": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Art 2_1",
+      "parentName": "Track Art",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2400.0,
+              "y": 1440.0,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 3.0,
+              "y": 3.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/track/track_2_1.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "background",
+            "layer": -200,
+            "zOrder": 0,
+            "mapLayer": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Art 3_1",
+      "parentName": "Track Art",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 3360.0,
+              "y": 1440.0,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 3.0,
+              "y": 3.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/track/track_3_1.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "background",
+            "layer": -200,
+            "zOrder": 0,
+            "mapLayer": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Art 4_1",
+      "parentName": "Track Art",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 4318.5,
+              "y": 1440.0,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 3.0,
+              "y": 3.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/track/track_4_1.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "background",
+            "layer": -200,
+            "zOrder": 0,
+            "mapLayer": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Art 0_2",
+      "parentName": "Track Art",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 481.5,
+              "y": 2398.5,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 3.0,
+              "y": 3.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/track/track_0_2.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "background",
+            "layer": -200,
+            "zOrder": 0,
+            "mapLayer": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Art 1_2",
+      "parentName": "Track Art",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1440.0,
+              "y": 2398.5,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 3.0,
+              "y": 3.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/track/track_1_2.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "background",
+            "layer": -200,
+            "zOrder": 0,
+            "mapLayer": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Art 2_2",
+      "parentName": "Track Art",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2400.0,
+              "y": 2398.5,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 3.0,
+              "y": 3.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/track/track_2_2.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "background",
+            "layer": -200,
+            "zOrder": 0,
+            "mapLayer": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Art 3_2",
+      "parentName": "Track Art",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 3360.0,
+              "y": 2398.5,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 3.0,
+              "y": 3.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/track/track_3_2.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "background",
+            "layer": -200,
+            "zOrder": 0,
+            "mapLayer": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Art 4_2",
+      "parentName": "Track Art",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 4318.5,
+              "y": 2398.5,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 3.0,
+              "y": 3.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/track/track_4_2.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "background",
+            "layer": -200,
+            "zOrder": 0,
+            "mapLayer": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Racing Line",
+      "parentName": null,
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 0",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1500.0,
+              "y": 520.0,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 0,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 1",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1649.9603612959452,
+              "y": 516.6421375993222,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 1,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 2",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1799.9547960298792,
+              "y": 515.449032296866,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 2,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 3",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1949.9543809593915,
+              "y": 515.620036182352,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 3,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 4",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2099.9510425467324,
+              "y": 516.6060950757399,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 4,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 5",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2249.944789826684,
+              "y": 517.9746222460193,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 5,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 6",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2399.9387144368498,
+              "y": 519.3229509871192,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 6,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 7",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2549.936159996587,
+              "y": 520.1351314491619,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 7,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 8",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2699.9340232022255,
+              "y": 519.4338782609831,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 8,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 9",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2849.9271011412407,
+              "y": 517.9942550453549,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 9,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 10",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2999.9231819056617,
+              "y": 516.9477763768425,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 10,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 11",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 3149.920740860314,
+              "y": 517.491983164498,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 11,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 12",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 3299.8725776506985,
+              "y": 521.1122647054591,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 12,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 13",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 3449.598533066384,
+              "y": 529.9673717068758,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 13,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 14",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 3599.2579548312306,
+              "y": 540.011430198916,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 14,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 15",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 3748.837895989604,
+              "y": 551.0846783229841,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 15,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 16",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 3896.8225226627533,
+              "y": 574.8500824030714,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 16,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 17",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 4036.1736956662608,
+              "y": 628.9137354726148,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 17,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 18",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 4156.424235986589,
+              "y": 718.0129376644046,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 18,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 19",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 4254.093443245063,
+              "y": 831.4705551206423,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 19,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 20",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 4323.726801722526,
+              "y": 963.885618611371,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 20,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 21",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 4356.570889036378,
+              "y": 1109.9275436183455,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 21,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 22",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 4365.04908455019,
+              "y": 1259.601555746756,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 22,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 23",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 4360.589472553412,
+              "y": 1409.5132328633094,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 23,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 24",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 4347.028675081553,
+              "y": 1558.861767357192,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 24,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 25",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 4321.010038926072,
+              "y": 1706.533113795171,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 25,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 26",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 4279.096744097393,
+              "y": 1850.4492860892715,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 26,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 27",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 4216.0992148148935,
+              "y": 1986.420665123294,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 27,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 28",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 4134.882510773351,
+              "y": 2112.3601281373653,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 28,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 29",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 4032.1560983197905,
+              "y": 2221.249122407803,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 29,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 30",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 3905.212770111143,
+              "y": 2300.1785850823717,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 30,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 31",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 3763.2446329701097,
+              "y": 2348.0279910264376,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 31,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 32",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 3615.996941643656,
+              "y": 2376.247720763539,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 32,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 33",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 3466.745147326993,
+              "y": 2390.7937208182902,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 33,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 34",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 3316.8137771171782,
+              "y": 2391.17428056976,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 34,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 35",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 3167.742810101561,
+              "y": 2375.296607912588,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 35,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 36",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 3022.510312431632,
+              "y": 2338.5538343072726,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 36,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 37",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2887.3440518207854,
+              "y": 2274.047124740734,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 37,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 38",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2769.513486601797,
+              "y": 2181.9005229685085,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 38,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 39",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2690.8993773765974,
+              "y": 2055.9025291571097,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 39,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 40",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2664.9291407122164,
+              "y": 1908.4020927686263,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 40,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 41",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2640.1830198637454,
+              "y": 1760.6448242455078,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 41,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 42",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2603.3612758502345,
+              "y": 1615.246628851183,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 42,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 43",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2551.416114415963,
+              "y": 1474.9786896228784,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 43,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 44",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2449.799705798284,
+              "y": 1366.2027087005933,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 44,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 45",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2319.290719380315,
+              "y": 1293.0270821656652,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 45,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 46",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2174.246463381721,
+              "y": 1257.469234015797,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 46,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 47",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 2025.0545445839339,
+              "y": 1267.9379886939785,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 47,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 48",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1885.662029267344,
+              "y": 1321.0644996655728,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 48,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 49",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1790.320264819036,
+              "y": 1434.3782904005952,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 49,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 50",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1740.2179736193757,
+              "y": 1575.443752765547,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 50,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 51",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1717.7032725959148,
+              "y": 1723.3501363265998,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 51,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 52",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1742.761403432397,
+              "y": 1870.9661089067836,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 52,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 53",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1763.465409624864,
+              "y": 2019.0474277631326,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 53,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 54",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1729.6240967264011,
+              "y": 2164.760472044026,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 54,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 55",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1661.5363788998561,
+              "y": 2297.7904708464807,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 55,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 56",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1545.902696864067,
+              "y": 2390.377374937926,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 56,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 57",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1401.5266845021163,
+              "y": 2429.5541406234074,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 57,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 58",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1252.17756892843,
+              "y": 2442.3606091545194,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 58,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 59",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1102.2790873364177,
+              "y": 2438.81994634669,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 59,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 60",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 953.482509843254,
+              "y": 2420.4610949806633,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 60,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 61",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 808.8052702773617,
+              "y": 2381.6139831072,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 61,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 62",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 678.5112258843436,
+              "y": 2308.740552524338,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 62,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 63",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 583.5710610295832,
+              "y": 2193.4997481305313,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 63,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 64",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 519.4047587576215,
+              "y": 2058.1331992602463,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 64,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 65",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 474.016291503395,
+              "y": 1915.2317107714505,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 65,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 66",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 446.1621034397788,
+              "y": 1767.9939495828858,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 66,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 67",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 436.63526110236046,
+              "y": 1618.3551835952214,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 67,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 68",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 439.06257101290777,
+              "y": 1468.4024231678263,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 68,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 69",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 450.1151947133233,
+              "y": 1318.826122014498,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 69,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 70",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 466.5959264581174,
+              "y": 1169.7425890616619,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 70,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 71",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 493.4759442882201,
+              "y": 1022.2453675593251,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 71,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 72",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 543.2384674667663,
+              "y": 881.0536093524204,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 72,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 73",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 625.487139375595,
+              "y": 755.9607245621587,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 73,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 74",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 731.3709804499046,
+              "y": 650.0879397717086,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 74,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 75",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 857.7722185744585,
+              "y": 569.9823363601064,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 75,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 76",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1000.9797524586713,
+              "y": 527.3599904794805,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 76,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 77",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1150.4924504194248,
+              "y": 516.9207965361478,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 77,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 78",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1300.469972793491,
+              "y": 518.9684671994107,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 78,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Waypoint 79",
+      "parentName": "Racing Line",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1450.4492155577595,
+              "y": 520.9706724222939,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceWaypoint2DComponent",
+          "fields": {
+            "order": 79,
+            "halfWidth": 0.0,
+            "speed": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Grid",
+      "parentName": null,
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Slot 0",
+      "parentName": "Grid",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1426.4961149020826,
+              "y": 479.056483410596,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0011103419738106427
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceGridSlot2DComponent",
+          "fields": {
+            "slot": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Slot 1",
+      "parentName": "Grid",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1329.4880476767505,
+              "y": 561.684157941578,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.023171392958885706
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceGridSlot2DComponent",
+          "fields": {
+            "slot": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "Slot 2",
+      "parentName": "Grid",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1229.2245112185656,
+              "y": 475.3457664083552,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.01752304372452356
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceGridSlot2DComponent",
+          "fields": {
+            "slot": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "Slot 3",
+      "parentName": "Grid",
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1127.5450730059156,
+              "y": 559.3263297274596,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -0.02497289641321549
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RaceGridSlot2DComponent",
+          "fields": {
+            "slot": 3
+          }
+        }
+      ]
+    },
+    {
+      "name": "Left Wall",
+      "parentName": null,
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RigidBody2DComponent",
+          "fields": {
+            "bodyType": "static",
+            "mass": 0.0,
+            "layer": 0,
+            "collidesWith": null,
+            "isSensor": false,
+            "friction": 0.1,
+            "restitution": 0.3,
+            "gravityScale": 1.0,
+            "linearDamping": 0.05,
+            "angularDamping": 0.05,
+            "continuousCollision": false,
+            "canSleep": true,
+            "lockRotation": false,
+            "initialVelocity": {
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            "initialAngularVelocity": 0.0,
+            "groupIndex": 0
+          }
+        },
+        {
+          "type": "Collider2DComponent",
+          "fields": {
+            "shape": "chain",
+            "size": {
+              "x": 64.0,
+              "y": 64.0
+            },
+            "radius": 32.0,
+            "height": 64.0,
+            "points": [
+              {
+                "dx": 1494.4124958984899,
+                "dy": 297.07001144324346
+              },
+              {
+                "dx": 1542.2811461990266,
+                "dy": 295.69761643062384
+              },
+              {
+                "dx": 1591.5575579472868,
+                "dy": 294.5902305661464
+              },
+              {
+                "dx": 1640.671546908818,
+                "dy": 293.7503805533074
+              },
+              {
+                "dx": 1689.6333019381796,
+                "dy": 293.1426606333289
+              },
+              {
+                "dx": 1738.4585999982269,
+                "dy": 292.7307160506198
+              },
+              {
+                "dx": 1787.174046552896,
+                "dy": 292.48752424389795
+              },
+              {
+                "dx": 1835.7916292738314,
+                "dy": 292.38961966547447
+              },
+              {
+                "dx": 1884.3211168640532,
+                "dy": 292.41624071311196
+              },
+              {
+                "dx": 1932.770421567293,
+                "dy": 292.54878459429915
+              },
+              {
+                "dx": 1981.1458766664878,
+                "dy": 292.770360949727
+              },
+              {
+                "dx": 2029.4524466390565,
+                "dy": 293.06541927124067
+              },
+              {
+                "dx": 2077.693882664387,
+                "dy": 293.4194311330924
+              },
+              {
+                "dx": 2125.87283240599,
+                "dy": 293.81861244131085
+              },
+              {
+                "dx": 2173.9909100225664,
+                "dy": 294.24967381596423
+              },
+              {
+                "dx": 2222.048729906337,
+                "dy": 294.6995891977275
+              },
+              {
+                "dx": 2270.0459054734665,
+                "dy": 295.15537403695475
+              },
+              {
+                "dx": 2317.981012242975,
+                "dy": 295.60386512196277
+              },
+              {
+                "dx": 2365.851512247436,
+                "dy": 296.0314943159446
+              },
+              {
+                "dx": 2413.653634314846,
+                "dy": 296.42404823645694
+              },
+              {
+                "dx": 2461.3726762183983,
+                "dy": 296.7663437032484
+              },
+              {
+                "dx": 2508.805877325494,
+                "dy": 297.0371505163809
+              },
+              {
+                "dx": 2555.95084299334,
+                "dy": 297.136063928269
+              },
+              {
+                "dx": 2603.14307503562,
+                "dy": 297.0431859186143
+              },
+              {
+                "dx": 2650.523289403258,
+                "dy": 296.7991697045734
+              },
+              {
+                "dx": 2698.0847054741707,
+                "dy": 296.44154650058215
+              },
+              {
+                "dx": 2745.822772303053,
+                "dy": 296.0085558910414
+              },
+              {
+                "dx": 2793.730754072756,
+                "dy": 295.5366920278308
+              },
+              {
+                "dx": 2841.8072448198304,
+                "dy": 295.062019561111
+              },
+              {
+                "dx": 2890.054031264719,
+                "dy": 294.620998736439
+              },
+              {
+                "dx": 2938.475380761173,
+                "dy": 294.25104755852794
+              },
+              {
+                "dx": 2987.0780769572602,
+                "dy": 293.99114551284003
+              },
+              {
+                "dx": 3035.875375173286,
+                "dy": 293.88250445637465
+              },
+              {
+                "dx": 3084.8858538629215,
+                "dy": 293.97107328809227
+              },
+              {
+                "dx": 3134.1175948119885,
+                "dy": 294.30781438287727
+              },
+              {
+                "dx": 3183.5847545273004,
+                "dy": 294.9444136720803
+              },
+              {
+                "dx": 3233.33327996126,
+                "dy": 295.9416219466588
+              },
+              {
+                "dx": 3283.4020559725177,
+                "dy": 297.3764176983485
+              },
+              {
+                "dx": 3333.806686293674,
+                "dy": 299.33257260493144
+              },
+              {
+                "dx": 3384.6357461445596,
+                "dy": 301.9054970362905
+              },
+              {
+                "dx": 3435.6708552570644,
+                "dy": 305.21345068740703
+              },
+              {
+                "dx": 3484.2863898928213,
+                "dy": 309.04469281876743
+              },
+              {
+                "dx": 3530.3912381666755,
+                "dy": 312.35239429626324
+              },
+              {
+                "dx": 3576.9888491771603,
+                "dy": 315.28046206709905
+              },
+              {
+                "dx": 3624.9516390451045,
+                "dy": 318.1546203418347
+              },
+              {
+                "dx": 3674.3859152650643,
+                "dy": 321.2873992178394
+              },
+              {
+                "dx": 3725.4387871074614,
+                "dy": 325.0582785379091
+              },
+              {
+                "dx": 3778.2945056271956,
+                "dy": 329.93914781600404
+              },
+              {
+                "dx": 3833.193891814605,
+                "dy": 336.5331901308529
+              },
+              {
+                "dx": 3890.4067413617377,
+                "dy": 345.64047379553807
+              },
+              {
+                "dx": 3950.1437293935087,
+                "dy": 358.3186784156219
+              },
+              {
+                "dx": 4012.404230496913,
+                "dy": 375.933048042481
+              },
+              {
+                "dx": 4076.6044850131707,
+                "dy": 400.067714045686
+              },
+              {
+                "dx": 4138.622160921476,
+                "dy": 430.6791692756467
+              },
+              {
+                "dx": 4195.337729191171,
+                "dy": 465.2542896758696
+              },
+              {
+                "dx": 4247.807859635705,
+                "dy": 503.0819440256294
+              },
+              {
+                "dx": 4296.883021778269,
+                "dy": 544.2448729201302
+              },
+              {
+                "dx": 4342.61943845258,
+                "dy": 588.4932488804106
+              },
+              {
+                "dx": 4385.04851681757,
+                "dy": 635.6798025850082
+              },
+              {
+                "dx": 4424.147310347793,
+                "dy": 685.7413635102275
+              },
+              {
+                "dx": 4459.819859725426,
+                "dy": 738.6862407210435
+              },
+              {
+                "dx": 4491.946367453712,
+                "dy": 794.716725623377
+              },
+              {
+                "dx": 4520.834594590861,
+                "dy": 855.6660397864357
+              },
+              {
+                "dx": 4544.210760088968,
+                "dy": 920.3053719011506
+              },
+              {
+                "dx": 4561.072597193303,
+                "dy": 983.9346199868176
+              },
+              {
+                "dx": 4572.682524613427,
+                "dy": 1045.275174170912
+              },
+              {
+                "dx": 4580.358169357697,
+                "dy": 1104.4796901460204
+              },
+              {
+                "dx": 4585.050598521795,
+                "dy": 1161.8446378497856
+              },
+              {
+                "dx": 4587.444659269228,
+                "dy": 1217.6194299653184
+              },
+              {
+                "dx": 4588.054926701534,
+                "dy": 1271.9993233679122
+              },
+              {
+                "dx": 4587.285169642402,
+                "dy": 1325.1274087669315
+              },
+              {
+                "dx": 4585.470529417625,
+                "dy": 1377.0872170404339
+              },
+              {
+                "dx": 4582.868113871876,
+                "dy": 1428.6309455464
+              },
+              {
+                "dx": 4579.317926133223,
+                "dy": 1481.114104635204
+              },
+              {
+                "dx": 4574.415045858681,
+                "dy": 1534.409476200202
+              },
+              {
+                "dx": 4568.143382399489,
+                "dy": 1587.7976656101118
+              },
+              {
+                "dx": 4560.412001334427,
+                "dy": 1641.3433771010195
+              },
+              {
+                "dx": 4551.085571170926,
+                "dy": 1695.1232578463412
+              },
+              {
+                "dx": 4539.9857374911135,
+                "dy": 1749.1868033676797
+              },
+              {
+                "dx": 4526.8835614227055,
+                "dy": 1803.5993309434878
+              },
+              {
+                "dx": 4511.461883248453,
+                "dy": 1858.448936472629
+              },
+              {
+                "dx": 4493.302344064052,
+                "dy": 1913.8066270074614
+              },
+              {
+                "dx": 4471.862086344592,
+                "dy": 1969.6897020773563
+              },
+              {
+                "dx": 4447.517147435208,
+                "dy": 2023.8411106235365
+              },
+              {
+                "dx": 4421.6687889575605,
+                "dy": 2075.0096397937755
+              },
+              {
+                "dx": 4393.922926773696,
+                "dy": 2124.970052777948
+              },
+              {
+                "dx": 4363.45689093315,
+                "dy": 2174.6240682305774
+              },
+              {
+                "dx": 4329.893274327983,
+                "dy": 2223.781096766124
+              },
+              {
+                "dx": 4292.807641654494,
+                "dy": 2272.1749135568293
+              },
+              {
+                "dx": 4251.726085843438,
+                "dy": 2319.4286069977416
+              },
+              {
+                "dx": 4206.177778353791,
+                "dy": 2364.993505287017
+              },
+              {
+                "dx": 4155.735646877977,
+                "dy": 2408.133787393897
+              },
+              {
+                "dx": 4100.0729078495915,
+                "dy": 2447.911254352483
+              },
+              {
+                "dx": 4040.995975213161,
+                "dy": 2482.17878009493
+              },
+              {
+                "dx": 3981.87051386328,
+                "dy": 2510.0125861104366
+              },
+              {
+                "dx": 3923.8833444279135,
+                "dy": 2532.489968315609
+              },
+              {
+                "dx": 3866.974719062745,
+                "dy": 2550.84465919387
+              },
+              {
+                "dx": 3810.982884078247,
+                "dy": 2565.952109854345
+              },
+              {
+                "dx": 3755.720295813705,
+                "dy": 2578.4292151933987
+              },
+              {
+                "dx": 3701.0821110802817,
+                "dy": 2588.6965240131503
+              },
+              {
+                "dx": 3646.962873032371,
+                "dy": 2597.087280383706
+              },
+              {
+                "dx": 3593.2033209082483,
+                "dy": 2603.8403249389585
+              },
+              {
+                "dx": 3539.7141088455023,
+                "dy": 2609.115788089506
+              },
+              {
+                "dx": 3485.616992226079,
+                "dy": 2613.080133670003
+              },
+              {
+                "dx": 3430.452599454271,
+                "dy": 2615.408423023804
+              },
+              {
+                "dx": 3375.0067755661817,
+                "dy": 2615.8866702808837
+              },
+              {
+                "dx": 3319.570108543427,
+                "dy": 2614.524150869393
+              },
+              {
+                "dx": 3263.9790222375586,
+                "dy": 2611.27866432858
+              },
+              {
+                "dx": 3208.0738841817238,
+                "dy": 2606.0302433525117
+              },
+              {
+                "dx": 3151.682895853096,
+                "dy": 2598.5690630008244
+              },
+              {
+                "dx": 3094.5592493103773,
+                "dy": 2588.5592482316106
+              },
+              {
+                "dx": 3036.4796387110973,
+                "dy": 2575.483246645597
+              },
+              {
+                "dx": 2977.0734859831623,
+                "dy": 2558.568333196258
+              },
+              {
+                "dx": 2917.6778366305493,
+                "dy": 2537.2487701486248
+              },
+              {
+                "dx": 2860.766539607699,
+                "dy": 2512.390829987956
+              },
+              {
+                "dx": 2805.827966066385,
+                "dy": 2484.3819814167723
+              },
+              {
+                "dx": 2751.654159417173,
+                "dy": 2452.2478239036604
+              },
+              {
+                "dx": 2698.40515182885,
+                "dy": 2415.3212992999943
+              },
+              {
+                "dx": 2646.4379726784473,
+                "dy": 2372.7227750445886
+              },
+              {
+                "dx": 2596.442888335492,
+                "dy": 2323.333861513731
+              },
+              {
+                "dx": 2548.7865537462003,
+                "dy": 2264.6420108105463
+              },
+              {
+                "dx": 2505.60378979767,
+                "dy": 2192.6146915822173
+              },
+              {
+                "dx": 2475.9074898567396,
+                "dy": 2115.3789601331346
+              },
+              {
+                "dx": 2459.299425757851,
+                "dy": 2046.4730807133924
+              },
+              {
+                "dx": 2449.777646896021,
+                "dy": 1986.6914934674946
+              },
+              {
+                "dx": 2443.4986969332845,
+                "dy": 1934.813426848246
+              },
+              {
+                "dx": 2438.270844987553,
+                "dy": 1890.363440340369
+              },
+              {
+                "dx": 2432.9127802875364,
+                "dy": 1853.920911983152
+              },
+              {
+                "dx": 2425.302778174346,
+                "dy": 1819.8469679404354
+              },
+              {
+                "dx": 2413.306128809713,
+                "dy": 1776.0051080774208
+              },
+              {
+                "dx": 2401.153694418007,
+                "dy": 1726.5555270219866
+              },
+              {
+                "dx": 2390.408003991095,
+                "dy": 1682.545810769465
+              },
+              {
+                "dx": 2380.1821294647016,
+                "dy": 1644.6037042755681
+              },
+              {
+                "dx": 2370.2051799922956,
+                "dy": 1613.8552125568228
+              },
+              {
+                "dx": 2361.0914598571103,
+                "dy": 1591.9577831249062
+              },
+              {
+                "dx": 2353.9301938467765,
+                "dy": 1579.254758907158
+              },
+              {
+                "dx": 2344.2345083925666,
+                "dy": 1568.3615385569844
+              },
+              {
+                "dx": 2327.358058333877,
+                "dy": 1553.3614532263407
+              },
+              {
+                "dx": 2305.019372692755,
+                "dy": 1536.8902028155226
+              },
+              {
+                "dx": 2279.501791940672,
+                "dy": 1521.1292688292012
+              },
+              {
+                "dx": 2252.2849328336943,
+                "dy": 1507.0800639816239
+              },
+              {
+                "dx": 2224.7758812626403,
+                "dy": 1495.466657137584
+              },
+              {
+                "dx": 2198.674291170812,
+                "dy": 1486.9145065444472
+              },
+              {
+                "dx": 2175.4301315705848,
+                "dy": 1481.7429548778728
+              },
+              {
+                "dx": 2151.6652709642412,
+                "dy": 1479.5405019764335
+              },
+              {
+                "dx": 2124.206670349849,
+                "dy": 1479.664280840585
+              },
+              {
+                "dx": 2095.049029645674,
+                "dy": 1482.2219502287373
+              },
+              {
+                "dx": 2066.5658600137444,
+                "dy": 1487.078604461954
+              },
+              {
+                "dx": 2040.800240368465,
+                "dy": 1493.8083404979766
+              },
+              {
+                "dx": 2020.2514844621032,
+                "dy": 1501.3820568244134
+              },
+              {
+                "dx": 2008.3268258985095,
+                "dy": 1507.2964723969887
+              },
+              {
+                "dx": 2004.4280445019342,
+                "dy": 1510.027710235529
+              },
+              {
+                "dx": 1999.8343437198387,
+                "dy": 1516.443993944142
+              },
+              {
+                "dx": 1990.4165571015046,
+                "dy": 1532.8358255696196
+              },
+              {
+                "dx": 1979.3618085482192,
+                "dy": 1557.2855445116463
+              },
+              {
+                "dx": 1968.5745343236824,
+                "dy": 1587.1678568424022
+              },
+              {
+                "dx": 1958.8182406389035,
+                "dy": 1620.6606229082763
+              },
+              {
+                "dx": 1950.4067790521904,
+                "dy": 1656.4965128533563
+              },
+              {
+                "dx": 1943.8777984941198,
+                "dy": 1691.2087256045115
+              },
+              {
+                "dx": 1940.6301984008428,
+                "dy": 1713.8558098771234
+              },
+              {
+                "dx": 1941.6957656986538,
+                "dy": 1731.499733941616
+              },
+              {
+                "dx": 1946.3808358464273,
+                "dy": 1759.8907803105456
+              },
+              {
+                "dx": 1954.9216903948438,
+                "dy": 1798.8591766445504
+              },
+              {
+                "dx": 1966.1137408626191,
+                "dy": 1847.3620914755315
+              },
+              {
+                "dx": 1977.7671069623698,
+                "dy": 1906.3598230715686
+              },
+              {
+                "dx": 1985.9587033170098,
+                "dy": 1978.7041279612254
+              },
+              {
+                "dx": 1983.683527946197,
+                "dy": 2061.030012098799
+              },
+              {
+                "dx": 1970.3341142171355,
+                "dy": 2133.564882817797
+              },
+              {
+                "dx": 1954.4470325178718,
+                "dy": 2194.096409565272
+              },
+              {
+                "dx": 1934.3587926814034,
+                "dy": 2254.2906983884195
+              },
+              {
+                "dx": 1908.8390670783965,
+                "dy": 2315.2474209489083
+              },
+              {
+                "dx": 1876.171408533482,
+                "dy": 2377.1586873774545
+              },
+              {
+                "dx": 1833.8489014031466,
+                "dy": 2439.6045384081726
+              },
+              {
+                "dx": 1778.607037101143,
+                "dy": 2500.828819741131
+              },
+              {
+                "dx": 1709.940715749947,
+                "dy": 2554.8761109825996
+              },
+              {
+                "dx": 1636.9586947971445,
+                "dy": 2593.9401545426745
+              },
+              {
+                "dx": 1568.5864394580208,
+                "dy": 2619.5460795507142
+              },
+              {
+                "dx": 1504.6450570909615,
+                "dy": 2636.7674940594566
+              },
+              {
+                "dx": 1443.8588222965557,
+                "dy": 2648.6091330129575
+              },
+              {
+                "dx": 1385.2160313101947,
+                "dy": 2656.68763930696
+              },
+              {
+                "dx": 1328.0618700284926,
+                "dy": 2661.9235324545307
+              },
+              {
+                "dx": 1271.9685115331436,
+                "dy": 2664.8607505525483
+              },
+              {
+                "dx": 1216.5972132291522,
+                "dy": 2665.850522906917
+              },
+              {
+                "dx": 1161.5977733581915,
+                "dy": 2665.07844106128
+              },
+              {
+                "dx": 1106.8182418525578,
+                "dy": 2662.6098083588276
+              },
+              {
+                "dx": 1052.1512387885307,
+                "dy": 2658.4799026192504
+              },
+              {
+                "dx": 997.0984985575573,
+                "dy": 2652.599635451362
+              },
+              {
+                "dx": 941.2672157729165,
+                "dy": 2644.6375777354338
+              },
+              {
+                "dx": 884.5206157721182,
+                "dy": 2634.2011155541877
+              },
+              {
+                "dx": 826.6283702248327,
+                "dy": 2620.7118680625704
+              },
+              {
+                "dx": 767.4466434763442,
+                "dy": 2603.3796125564018
+              },
+              {
+                "dx": 706.7893666576925,
+                "dy": 2581.0896498081643
+              },
+              {
+                "dx": 644.6157823940222,
+                "dy": 2552.1983493616
+              },
+              {
+                "dx": 581.4697438704327,
+                "dy": 2514.525135989798
+              },
+              {
+                "dx": 520.7630361309728,
+                "dy": 2467.068925608058
+              },
+              {
+                "dx": 467.9677766676558,
+                "dy": 2413.265963161728
+              },
+              {
+                "dx": 424.4546151490831,
+                "dy": 2357.6157089034077
+              },
+              {
+                "dx": 388.48809939708576,
+                "dy": 2301.7210640273443
+              },
+              {
+                "dx": 358.42044466256993,
+                "dy": 2246.285011275683
+              },
+              {
+                "dx": 332.9182616590359,
+                "dy": 2191.533514506962
+              },
+              {
+                "dx": 311.0016397454034,
+                "dy": 2137.487720152123
+              },
+              {
+                "dx": 291.9581980141038,
+                "dy": 2084.1661818895595
+              },
+              {
+                "dx": 275.22914633486977,
+                "dy": 2031.529374113795
+              },
+              {
+                "dx": 260.21314657356174,
+                "dy": 1978.883293955875
+              },
+              {
+                "dx": 246.23617189678757,
+                "dy": 1923.2438246029628
+              },
+              {
+                "dx": 234.81543016163195,
+                "dy": 1865.143453119545
+              },
+              {
+                "dx": 226.36843749471294,
+                "dy": 1807.9796809070046
+              },
+              {
+                "dx": 220.3958241659143,
+                "dy": 1751.979012008036
+              },
+              {
+                "dx": 216.4337219834142,
+                "dy": 1696.9841280281057
+              },
+              {
+                "dx": 214.1512514373209,
+                "dy": 1642.79069471723
+              },
+              {
+                "dx": 213.302637509265,
+                "dy": 1589.277535520022
+              },
+              {
+                "dx": 213.69828432184772,
+                "dy": 1536.3449785469077
+              },
+              {
+                "dx": 215.18988880957022,
+                "dy": 1483.909370190963
+              },
+              {
+                "dx": 217.66145505217037,
+                "dy": 1431.8930512884463
+              },
+              {
+                "dx": 221.0230577458978,
+                "dy": 1380.2546751352643
+              },
+              {
+                "dx": 225.18331023081257,
+                "dy": 1329.0645011232418
+              },
+              {
+                "dx": 229.95552096649305,
+                "dy": 1279.0221460649004
+              },
+              {
+                "dx": 235.00509078542504,
+                "dy": 1229.4514461186188
+              },
+              {
+                "dx": 240.68577916463025,
+                "dy": 1178.783122858939
+              },
+              {
+                "dx": 247.41051318213536,
+                "dy": 1126.7039870848491
+              },
+              {
+                "dx": 255.62513337450218,
+                "dy": 1073.1645912364968
+              },
+              {
+                "dx": 265.8751626247479,
+                "dy": 1018.0593325978581
+              },
+              {
+                "dx": 278.84058025865113,
+                "dy": 961.3309688430395
+              },
+              {
+                "dx": 295.36026742683737,
+                "dy": 902.9314618161477
+              },
+              {
+                "dx": 316.5160584131436,
+                "dy": 842.9348837262979
+              },
+              {
+                "dx": 343.5341084035622,
+                "dy": 781.8207066882595
+              },
+              {
+                "dx": 375.7459797985033,
+                "dy": 723.6714797062818
+              },
+              {
+                "dx": 410.4584535260335,
+                "dy": 670.7420048282378
+              },
+              {
+                "dx": 447.774530643856,
+                "dy": 621.082453394247
+              },
+              {
+                "dx": 488.25251665147914,
+                "dy": 573.7862690473094
+              },
+              {
+                "dx": 531.9412584158174,
+                "dy": 528.9516959334911
+              },
+              {
+                "dx": 578.9091505174237,
+                "dy": 486.76919944186665
+              },
+              {
+                "dx": 629.2336419524818,
+                "dy": 447.5148756406394
+              },
+              {
+                "dx": 682.9690877613497,
+                "dy": 411.5635932149825
+              },
+              {
+                "dx": 740.1484626343916,
+                "dy": 379.36534392370703
+              },
+              {
+                "dx": 802.3856875844074,
+                "dy": 350.81129010434114
+              },
+              {
+                "dx": 869.008525395753,
+                "dy": 328.02078157969606
+              },
+              {
+                "dx": 934.9811522373487,
+                "dy": 312.4433863433261
+              },
+              {
+                "dx": 997.7078729297799,
+                "dy": 302.78364156474504
+              },
+              {
+                "dx": 1057.143427494204,
+                "dy": 297.2810345183291
+              },
+              {
+                "dx": 1113.6623748923562,
+                "dy": 294.60944571397886
+              },
+              {
+                "dx": 1167.6522612589808,
+                "dy": 293.8070552978725
+              },
+              {
+                "dx": 1219.4720914043796,
+                "dy": 294.163106164314
+              },
+              {
+                "dx": 1269.4091607760015,
+                "dy": 295.14359381476856
+              },
+              {
+                "dx": 1317.6825592138787,
+                "dy": 296.32583615264474
+              },
+              {
+                "dx": 1364.4395079430737,
+                "dy": 297.370294392726
+              },
+              {
+                "dx": 1409.8068561710572,
+                "dy": 297.9845213388196
+              },
+              {
+                "dx": 1454.0610730851738,
+                "dy": 297.9316994582016
+              }
+            ],
+            "cornerRadius": 0.0,
+            "thickness": 18.0,
+            "loop": true,
+            "offset": {
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "oneWay": false,
+            "oneWayDirection": "fromAbove",
+            "reflectivity": 0.0,
+            "showDebugOutline": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "Right Wall",
+      "parentName": null,
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "RigidBody2DComponent",
+          "fields": {
+            "bodyType": "static",
+            "mass": 0.0,
+            "layer": 0,
+            "collidesWith": null,
+            "isSensor": false,
+            "friction": 0.1,
+            "restitution": 0.3,
+            "gravityScale": 1.0,
+            "linearDamping": 0.05,
+            "angularDamping": 0.05,
+            "continuousCollision": false,
+            "canSleep": true,
+            "lockRotation": false,
+            "initialVelocity": {
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            "initialAngularVelocity": 0.0,
+            "groupIndex": 0
+          }
+        },
+        {
+          "type": "Collider2DComponent",
+          "fields": {
+            "shape": "chain",
+            "size": {
+              "x": 64.0,
+              "y": 64.0
+            },
+            "radius": 32.0,
+            "height": 64.0,
+            "points": [
+              {
+                "dx": 1505.5875041015101,
+                "dy": 742.9299885567566
+              },
+              {
+                "dx": 1553.679254382357,
+                "dy": 741.5519459260781
+              },
+              {
+                "dx": 1600.3784705745968,
+                "dy": 740.5029927746543
+              },
+              {
+                "dx": 1647.2503512135008,
+                "dy": 739.7018569875947
+              },
+              {
+                "dx": 1694.2811298922861,
+                "dy": 739.1184421454072
+              },
+              {
+                "dx": 1741.452353792779,
+                "dy": 738.7206682224346
+              },
+              {
+                "dx": 1788.7356628047205,
+                "dy": 738.4847903282116
+              },
+              {
+                "dx": 1836.1178488126152,
+                "dy": 738.3895003614367
+              },
+              {
+                "dx": 1883.5883195844704,
+                "dy": 738.4156387039019
+              },
+              {
+                "dx": 1931.1386358317122,
+                "dy": 738.5457994669473
+              },
+              {
+                "dx": 1978.7621596682216,
+                "dy": 738.7639908294285
+              },
+              {
+                "dx": 2026.453789387482,
+                "dy": 739.0553385011349
+              },
+              {
+                "dx": 2074.209762533324,
+                "dy": 739.4058220767089
+              },
+              {
+                "dx": 2122.0275144380644,
+                "dy": 739.8020353728426
+              },
+              {
+                "dx": 2169.905583338465,
+                "dy": 740.2309627798446
+              },
+              {
+                "dx": 2217.843556277652,
+                "dy": 740.6797642220805
+              },
+              {
+                "dx": 2265.8420525719985,
+                "dy": 741.1355615125676
+              },
+              {
+                "dx": 2313.902743911262,
+                "dy": 741.5852186866769
+              },
+              {
+                "dx": 2362.0284123791303,
+                "dy": 742.0151082608932
+              },
+              {
+                "dx": 2410.223050033989,
+                "dy": 742.4108541976782
+              },
+              {
+                "dx": 2458.501531877973,
+                "dy": 742.7571020494013
+              },
+              {
+                "dx": 2507.0667495523708,
+                "dy": 743.0337597350931
+              },
+              {
+                "dx": 2555.921476855065,
+                "dy": 743.1360629614863
+              },
+              {
+                "dx": 2604.7290011882283,
+                "dy": 743.0403662216276
+              },
+              {
+                "dx": 2653.3474839618484,
+                "dy": 742.7902278269255
+              },
+              {
+                "dx": 2701.7833409302802,
+                "dy": 742.426210021384
+              },
+              {
+                "dx": 2750.0413209001117,
+                "dy": 741.9886046014453
+              },
+              {
+                "dx": 2798.128682582158,
+                "dy": 741.5150078962441
+              },
+              {
+                "dx": 2846.0475120857377,
+                "dy": 741.0418623046072
+              },
+              {
+                "dx": 2893.796708267754,
+                "dy": 740.6052948376033
+              },
+              {
+                "dx": 2941.372538619367,
+                "dy": 740.2416376793788
+              },
+              {
+                "dx": 2988.768434983277,
+                "dy": 739.9879422387177
+              },
+              {
+                "dx": 3035.97084409593,
+                "dy": 739.8824942385324
+              },
+              {
+                "dx": 3082.9601279735357,
+                "dy": 739.9669158469652
+              },
+              {
+                "dx": 3129.7260154004166,
+                "dy": 740.2861928164868
+              },
+              {
+                "dx": 3176.2507158965614,
+                "dy": 740.8841090091996
+              },
+              {
+                "dx": 3222.482660718544,
+                "dy": 741.8096114480913
+              },
+              {
+                "dx": 3268.3741605249243,
+                "dy": 743.1231645831868
+              },
+              {
+                "dx": 3313.8968616659813,
+                "dy": 744.8879551145523
+              },
+              {
+                "dx": 3358.944494266929,
+                "dy": 747.1649265568343
+              },
+              {
+                "dx": 3403.7073607965576,
+                "dy": 750.0666118786851
+              },
+              {
+                "dx": 3450.7940144475083,
+                "dy": 753.7853597101933
+              },
+              {
+                "dx": 3500.442581726474,
+                "dy": 757.3457402885678
+              },
+              {
+                "dx": 3549.655596893502,
+                "dy": 760.4421105944602
+              },
+              {
+                "dx": 3597.5209086709347,
+                "dy": 763.3102729299374
+              },
+              {
+                "dx": 3643.8945729553484,
+                "dy": 766.243889275184
+              },
+              {
+                "dx": 3688.580925550633,
+                "dy": 769.5326850468302
+              },
+              {
+                "dx": 3731.318245659083,
+                "dy": 773.4582917088109
+              },
+              {
+                "dx": 3771.733453534651,
+                "dy": 778.2781556102977
+              },
+              {
+                "dx": 3809.327283599907,
+                "dy": 784.2087370443137
+              },
+              {
+                "dx": 3843.501315931998,
+                "dy": 791.3814863905209
+              },
+              {
+                "dx": 3873.622023694202,
+                "dy": 799.7909240752022
+              },
+              {
+                "dx": 3899.2918589569113,
+                "dy": 809.306315158818
+              },
+              {
+                "dx": 3923.2771886525315,
+                "dy": 821.2461198980559
+              },
+              {
+                "dx": 3948.4670107105194,
+                "dy": 836.6985632309302
+              },
+              {
+                "dx": 3973.8397125617535,
+                "dy": 855.0158218903011
+              },
+              {
+                "dx": 3998.2918630974787,
+                "dy": 875.5443144494867
+              },
+              {
+                "dx": 4021.5313262102813,
+                "dy": 898.0387611668548
+              },
+              {
+                "dx": 4043.276436920568,
+                "dy": 922.2244682182684
+              },
+              {
+                "dx": 4063.2602672613903,
+                "dy": 947.8034594576441
+              },
+              {
+                "dx": 4081.2282231915956,
+                "dy": 974.4496236850573
+              },
+              {
+                "dx": 4096.8670451427615,
+                "dy": 1001.6667898473831
+              },
+              {
+                "dx": 4109.214614446123,
+                "dy": 1027.3779844660235
+              },
+              {
+                "dx": 4118.408471483276,
+                "dy": 1053.002059946314
+              },
+              {
+                "dx": 4126.026271915972,
+                "dy": 1082.1725702030647
+              },
+              {
+                "dx": 4132.191008210853,
+                "dy": 1115.155242698074
+              },
+              {
+                "dx": 4136.806657830307,
+                "dy": 1151.1493443312293
+              },
+              {
+                "dx": 4139.90636340293,
+                "dy": 1189.4600310289507
+              },
+              {
+                "dx": 4141.605408566717,
+                "dy": 1229.5928393804943
+              },
+              {
+                "dx": 4142.055636347133,
+                "dy": 1271.203708278393
+              },
+              {
+                "dx": 4141.422429352897,
+                "dy": 1314.063195214528
+              },
+              {
+                "dx": 4139.877298340111,
+                "dy": 1358.0432568981257
+              },
+              {
+                "dx": 4137.641517971416,
+                "dy": 1402.3768353369862
+              },
+              {
+                "dx": 4134.728269913264,
+                "dy": 1445.67348412402
+              },
+              {
+                "dx": 4130.839159086243,
+                "dy": 1487.9720702213374
+              },
+              {
+                "dx": 4125.913967763617,
+                "dy": 1529.9258691042724
+              },
+              {
+                "dx": 4119.931720879877,
+                "dy": 1571.3925191314438
+              },
+              {
+                "dx": 4112.862437600334,
+                "dy": 1612.1986824565863
+              },
+              {
+                "dx": 4104.66515198448,
+                "dy": 1652.171403383134
+              },
+              {
+                "dx": 4095.3079782102186,
+                "dy": 1691.0892603951077
+              },
+              {
+                "dx": 4084.7658405773354,
+                "dy": 1728.6549182406313
+              },
+              {
+                "dx": 4073.0310760853613,
+                "dy": 1764.5147608138072
+              },
+              {
+                "dx": 4060.1228430062397,
+                "dy": 1798.2639295250337
+              },
+              {
+                "dx": 4045.0588142630454,
+                "dy": 1831.6347370031901
+              },
+              {
+                "dx": 4027.602116326685,
+                "dy": 1866.137771123937
+              },
+              {
+                "dx": 4008.7577004459513,
+                "dy": 1900.106208579071
+              },
+              {
+                "dx": 3989.0419582634354,
+                "dy": 1932.2824535748746
+              },
+              {
+                "dx": 3968.502087755132,
+                "dy": 1962.4146676527675
+              },
+              {
+                "dx": 3947.230979268105,
+                "dy": 1990.230290600682
+              },
+              {
+                "dx": 3925.371308341904,
+                "dy": 2015.440845398818
+              },
+              {
+                "dx": 3903.1018757606384,
+                "dy": 2037.7917368514752
+              },
+              {
+                "dx": 3880.646388075963,
+                "dy": 2057.0755305592825
+              },
+              {
+                "dx": 3858.2688080554944,
+                "dy": 2073.1489599273814
+              },
+              {
+                "dx": 3834.300066689153,
+                "dy": 2086.9664303392133
+              },
+              {
+                "dx": 3806.5473993774935,
+                "dy": 2099.917712298286
+              },
+              {
+                "dx": 3775.0151885164096,
+                "dy": 2112.0684272933768
+              },
+              {
+                "dx": 3740.5560049187025,
+                "dy": 2123.136454088839
+              },
+              {
+                "dx": 3703.8629677168187,
+                "dy": 2133.0071670282155
+              },
+              {
+                "dx": 3665.484400253409,
+                "dy": 2141.652975967372
+              },
+              {
+                "dx": 3625.7759101748416,
+                "dy": 2149.100145382492
+              },
+              {
+                "dx": 3585.031010254941,
+                "dy": 2155.4081611433717
+              },
+              {
+                "dx": 3543.541403812612,
+                "dy": 2160.6138659020617
+              },
+              {
+                "dx": 3501.496290321155,
+                "dy": 2164.756250837024
+              },
+              {
+                "dx": 3459.8538724824452,
+                "dy": 2167.824856709611
+              },
+              {
+                "dx": 3419.1087413128735,
+                "dy": 2169.5527099478495
+              },
+              {
+                "dx": 3378.5627026320794,
+                "dy": 2169.9008460860987
+              },
+              {
+                "dx": 3338.032952916586,
+                "dy": 2168.906463408883
+              },
+              {
+                "dx": 3297.791873799428,
+                "dy": 2166.56224786832
+              },
+              {
+                "dx": 3258.1219757308236,
+                "dy": 2162.847224124233
+              },
+              {
+                "dx": 3219.346971146636,
+                "dy": 2157.7317087366123
+              },
+              {
+                "dx": 3181.914960215175,
+                "dy": 2151.1978647370033
+              },
+              {
+                "dx": 3146.341353073067,
+                "dy": 2143.2259115806505
+              },
+              {
+                "dx": 3113.4138142227034,
+                "dy": 2133.91869538229
+              },
+              {
+                "dx": 3082.475322614178,
+                "dy": 2122.812057714174
+              },
+              {
+                "dx": 3051.4436716689124,
+                "dy": 2109.205721992992
+              },
+              {
+                "dx": 3020.857653950115,
+                "dy": 2093.6413598676095
+              },
+              {
+                "dx": 2992.459494349834,
+                "dy": 2076.842988202295
+              },
+              {
+                "dx": 2966.8067466504403,
+                "dy": 2059.1239047317204
+              },
+              {
+                "dx": 2944.5000392482025,
+                "dy": 2040.947241781259
+              },
+              {
+                "dx": 2926.14619380965,
+                "dy": 2022.9811848827176
+              },
+              {
+                "dx": 2913.1033273757457,
+                "dy": 2007.369220853741
+              },
+              {
+                "dx": 2906.6165622285876,
+                "dy": 1997.4102952504
+              },
+              {
+                "dx": 2902.4077218823977,
+                "dy": 1984.9429525199766
+              },
+              {
+                "dx": 2896.9280358900014,
+                "dy": 1960.4661066135995
+              },
+              {
+                "dx": 2891.549367975841,
+                "dy": 1925.4236678640514
+              },
+              {
+                "dx": 2886.3595844911483,
+                "dy": 1881.9907586890065
+              },
+              {
+                "dx": 2880.3166633845326,
+                "dy": 1831.1055764086968
+              },
+              {
+                "dx": 2871.4399234793555,
+                "dy": 1772.6193456758406
+              },
+              {
+                "dx": 2858.313662623751,
+                "dy": 1712.9939195592895
+              },
+              {
+                "dx": 2845.0696159987115,
+                "dy": 1664.2182970020729
+              },
+              {
+                "dx": 2834.3445568444467,
+                "dy": 1620.4344795797497
+              },
+              {
+                "dx": 2822.2836843660134,
+                "dy": 1571.1932324396314
+              },
+              {
+                "dx": 2807.384975688028,
+                "dy": 1516.4876312063036
+              },
+              {
+                "dx": 2787.3601347323356,
+                "dy": 1456.065023584774
+              },
+              {
+                "dx": 2758.63605027309,
+                "dy": 1389.783851494265
+              },
+              {
+                "dx": 2716.8490599410757,
+                "dy": 1320.0137578428423
+              },
+              {
+                "dx": 2664.4108772622167,
+                "dy": 1257.873064024602
+              },
+              {
+                "dx": 2610.151410212052,
+                "dy": 1208.478980297508
+              },
+              {
+                "dx": 2555.394866031144,
+                "dy": 1167.7992758943124
+              },
+              {
+                "dx": 2499.3029148961577,
+                "dy": 1133.0526445041753
+              },
+              {
+                "dx": 2441.233603637863,
+                "dy": 1103.0820444303668
+              },
+              {
+                "dx": 2380.287177166954,
+                "dy": 1077.4568045669046
+              },
+              {
+                "dx": 2315.1097372531253,
+                "dy": 1056.3813639228683
+              },
+              {
+                "dx": 2244.600377734681,
+                "dy": 1041.1394176183562
+              },
+              {
+                "dx": 2172.866509138872,
+                "dy": 1034.0447023330894
+              },
+              {
+                "dx": 2104.3577552816955,
+                "dy": 1034.1061807339693
+              },
+              {
+                "dx": 2037.9069333602804,
+                "dy": 1039.897656489279
+              },
+              {
+                "dx": 1971.7992804355222,
+                "dy": 1051.26293770014
+              },
+              {
+                "dx": 1904.7859383961013,
+                "dy": 1069.054164934074
+              },
+              {
+                "dx": 1835.586407470475,
+                "dy": 1095.408154535515
+              },
+              {
+                "dx": 1762.9972326361785,
+                "dy": 1134.832526934157
+              },
+              {
+                "dx": 1691.9481065811017,
+                "dy": 1191.7946377917733
+              },
+              {
+                "dx": 1635.4536111705488,
+                "dy": 1259.261798318467
+              },
+              {
+                "dx": 1595.6798415601002,
+                "dy": 1325.233018739884
+              },
+              {
+                "dx": 1566.7325951998089,
+                "dy": 1388.0131832370655
+              },
+              {
+                "dx": 1544.7328987921926,
+                "dy": 1448.3360593679345
+              },
+              {
+                "dx": 1527.5515715347976,
+                "dy": 1506.9721884927658
+              },
+              {
+                "dx": 1513.9819882560691,
+                "dy": 1564.575884164462
+              },
+              {
+                "dx": 1502.9353406192322,
+                "dy": 1624.2329923628881
+              },
+              {
+                "dx": 1494.9544623953043,
+                "dy": 1696.8517416603274
+              },
+              {
+                "dx": 1497.8262724656438,
+                "dy": 1775.0413574422487
+              },
+              {
+                "dx": 1507.9069501703782,
+                "dy": 1841.479085723436
+              },
+              {
+                "dx": 1519.7021335214015,
+                "dy": 1896.3267985242517
+              },
+              {
+                "dx": 1530.1310168272785,
+                "dy": 1941.3571144433668
+              },
+              {
+                "dx": 1537.3140023717647,
+                "dy": 1976.4815932752465
+              },
+              {
+                "dx": 1540.4400900058997,
+                "dy": 1999.4204305595563
+              },
+              {
+                "dx": 1540.2845778965911,
+                "dy": 2012.9324955838376
+              },
+              {
+                "dx": 1535.4479090195316,
+                "dy": 2034.620511937854
+              },
+              {
+                "dx": 1526.9612235206732,
+                "dy": 2066.927690510583
+              },
+              {
+                "dx": 1516.7163830555155,
+                "dy": 2097.7952745515477
+              },
+              {
+                "dx": 1505.260892877061,
+                "dy": 2125.4036501574583
+              },
+              {
+                "dx": 1493.2847151412338,
+                "dy": 2148.4366289240766
+              },
+              {
+                "dx": 1481.984881770697,
+                "dy": 2165.5466764736993
+              },
+              {
+                "dx": 1473.2430048431227,
+                "dy": 2175.7614301076546
+              },
+              {
+                "dx": 1466.6535116484163,
+                "dy": 2181.074912053998
+              },
+              {
+                "dx": 1454.8466989309893,
+                "dy": 2186.8145953331777
+              },
+              {
+                "dx": 1433.2554174748507,
+                "dy": 2194.573710461863
+              },
+              {
+                "dx": 1404.4842623181644,
+                "dy": 2202.1598374420405
+              },
+              {
+                "dx": 1371.0422126019428,
+                "dy": 2208.5935181166424
+              },
+              {
+                "dx": 1334.5872274430378,
+                "dy": 2213.5705845471807
+              },
+              {
+                "dx": 1296.1463367494453,
+                "dy": 2217.0669277654306
+              },
+              {
+                "dx": 1256.3754850807045,
+                "dy": 2219.1334151488804
+              },
+              {
+                "dx": 1215.7664996826911,
+                "dy": 2219.8512965454765
+              },
+              {
+                "dx": 1174.7795121724187,
+                "dy": 2219.2732798508773
+              },
+              {
+                "dx": 1133.6604385953253,
+                "dy": 2217.4182805036553
+              },
+              {
+                "dx": 1092.6035817743702,
+                "dy": 2214.318211399762
+              },
+              {
+                "dx": 1052.2022057316904,
+                "dy": 2210.016782806044
+              },
+              {
+                "dx": 1012.9982395482044,
+                "dy": 2204.4436883774047
+              },
+              {
+                "dx": 975.3310334127195,
+                "dy": 2197.5439639490187
+              },
+              {
+                "dx": 939.7287075889981,
+                "dy": 2189.2905963476583
+              },
+              {
+                "dx": 906.7781797024654,
+                "dy": 2179.701995714458
+              },
+              {
+                "dx": 877.3150390423649,
+                "dy": 2168.97680718159
+              },
+              {
+                "dx": 852.3991956828962,
+                "dy": 2157.5566724418595
+              },
+              {
+                "dx": 833.0416131142133,
+                "dy": 2146.248616774698
+              },
+              {
+                "dx": 818.1386325569638,
+                "dy": 2134.677959048667
+              },
+              {
+                "dx": 803.8767229827371,
+                "dy": 2119.8700194517105
+              },
+              {
+                "dx": 788.4079597252905,
+                "dy": 2099.829047161974
+              },
+              {
+                "dx": 772.5364225499477,
+                "dy": 2074.9549168989097
+              },
+              {
+                "dx": 756.91164089575,
+                "dy": 2045.9833225043471
+              },
+              {
+                "dx": 741.9315173738634,
+                "dy": 2013.7016932556542
+              },
+              {
+                "dx": 727.8078777698396,
+                "dy": 1978.7786783683698
+              },
+              {
+                "dx": 714.588781803583,
+                "dy": 1941.6902553413738
+              },
+              {
+                "dx": 702.2582845442425,
+                "dy": 1902.8354926735321
+              },
+              {
+                "dx": 690.9401966603648,
+                "dy": 1863.1672262577342
+              },
+              {
+                "dx": 681.4451767556451,
+                "dy": 1825.7290970498238
+              },
+              {
+                "dx": 674.3776178178252,
+                "dy": 1789.6379355535983
+              },
+              {
+                "dx": 668.8206288216135,
+                "dy": 1751.8364855043221
+              },
+              {
+                "dx": 664.6345633018964,
+                "dy": 1712.3817564102947
+              },
+              {
+                "dx": 661.7123692428053,
+                "dy": 1671.6281367272964
+              },
+              {
+                "dx": 659.9651983512846,
+                "dy": 1629.9095170927417
+              },
+              {
+                "dx": 659.2988407047792,
+                "dy": 1587.4372270715112
+              },
+              {
+                "dx": 659.6259980492382,
+                "dy": 1544.37455698307
+              },
+              {
+                "dx": 660.8680128258229,
+                "dy": 1500.8507329860179
+              },
+              {
+                "dx": 662.9555274511757,
+                "dy": 1456.9766930955961
+              },
+              {
+                "dx": 665.8326301533291,
+                "dy": 1412.819138814527
+              },
+              {
+                "dx": 669.4518437282446,
+                "dy": 1368.3260617651858
+              },
+              {
+                "dx": 673.8014570417021,
+                "dy": 1322.8032496316382
+              },
+              {
+                "dx": 678.4773736101668,
+                "dy": 1276.8680504488773
+              },
+              {
+                "dx": 683.483368265357,
+                "dy": 1232.1338031412374
+              },
+              {
+                "dx": 689.037965681248,
+                "dy": 1189.0032101871004
+              },
+              {
+                "dx": 695.3608467477346,
+                "dy": 1147.652861347531
+              },
+              {
+                "dx": 702.6346472376156,
+                "dy": 1108.3762889277862
+              },
+              {
+                "dx": 711.0154641958521,
+                "dy": 1071.516583575031
+              },
+              {
+                "dx": 720.5630749970429,
+                "dy": 1037.5367084984919
+              },
+              {
+                "dx": 731.2476874066147,
+                "dy": 1006.9887648520486
+              },
+              {
+                "dx": 742.9428265299705,
+                "dy": 980.2865120165812
+              },
+              {
+                "dx": 757.3372843525041,
+                "dy": 954.5482353331224
+              },
+              {
+                "dx": 775.3148698726479,
+                "dy": 927.2489159450846
+              },
+              {
+                "dx": 795.6594134259144,
+                "dy": 900.1740303572816
+              },
+              {
+                "dx": 817.5871448546103,
+                "dy": 874.5431520380489
+              },
+              {
+                "dx": 840.8763104622326,
+                "dy": 850.6272057521261
+              },
+              {
+                "dx": 865.3072496631506,
+                "dy": 828.6641084500504
+              },
+              {
+                "dx": 890.6496056864587,
+                "dy": 808.8702324641353
+              },
+              {
+                "dx": 916.671464857188,
+                "dy": 791.4309370861747
+              },
+              {
+                "dx": 943.1050803667314,
+                "dy": 776.5109234265499
+              },
+              {
+                "dx": 968.0329974039628,
+                "dy": 764.9090669029424
+              },
+              {
+                "dx": 992.2027505399179,
+                "dy": 756.6688690490429
+              },
+              {
+                "dx": 1019.6619590248346,
+                "dy": 750.3305418546753
+              },
+              {
+                "dx": 1051.814115487288,
+                "dy": 745.4895422666762
+              },
+              {
+                "dx": 1087.9649687005776,
+                "dy": 742.2147740770006
+              },
+              {
+                "dx": 1127.3348496732851,
+                "dy": 740.399826311592
+              },
+              {
+                "dx": 1169.3317137403008,
+                "dy": 739.8038932231689
+              },
+              {
+                "dx": 1213.5082910914157,
+                "dy": 740.123231159618
+              },
+              {
+                "dx": 1259.5522753999157,
+                "dy": 741.0346587742301
+              },
+              {
+                "dx": 1307.250066128672,
+                "dy": 742.2038049827127
+              },
+              {
+                "dx": 1356.4691438389887,
+                "dy": 743.2990704276981
+              },
+              {
+                "dx": 1407.0925131162528,
+                "dy": 743.9762615558116
+              },
+              {
+                "dx": 1458.8369115327089,
+                "dy": 743.9061285089299
+              }
+            ],
+            "cornerRadius": 0.0,
+            "thickness": 18.0,
+            "loop": true,
+            "offset": {
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "oneWay": false,
+            "oneWayDirection": "fromAbove",
+            "reflectivity": 0.0,
+            "showDebugOutline": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "Car 0",
+      "parentName": null,
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1426.4961149020826,
+              "y": 479.056483410596,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0011103419738106427
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/cars/car_coral.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "main",
+            "layer": 0,
+            "zOrder": 10,
+            "mapLayer": null
+          }
+        },
+        {
+          "type": "RigidBody2DComponent",
+          "fields": {
+            "bodyType": "dynamic",
+            "mass": 1.0,
+            "layer": 0,
+            "collidesWith": null,
+            "isSensor": false,
+            "friction": 0.1,
+            "restitution": 0.3,
+            "gravityScale": 0.0,
+            "linearDamping": 0.0,
+            "angularDamping": 0.0,
+            "continuousCollision": true,
+            "canSleep": false,
+            "lockRotation": false,
+            "initialVelocity": {
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            "initialAngularVelocity": 0.0,
+            "groupIndex": 0
+          }
+        },
+        {
+          "type": "Collider2DComponent",
+          "fields": {
+            "shape": "box",
+            "size": {
+              "x": 64.0,
+              "y": 34.0
+            },
+            "radius": 32.0,
+            "height": 64.0,
+            "points": [
+              {
+                "dx": -32.0,
+                "dy": -32.0
+              },
+              {
+                "dx": 32.0,
+                "dy": -32.0
+              },
+              {
+                "dx": 32.0,
+                "dy": 32.0
+              },
+              {
+                "dx": -32.0,
+                "dy": 32.0
+              }
+            ],
+            "cornerRadius": 8.0,
+            "thickness": 2.0,
+            "loop": false,
+            "offset": {
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "oneWay": false,
+            "oneWayDirection": "fromAbove",
+            "reflectivity": 0.0,
+            "showDebugOutline": true
+          }
+        },
+        {
+          "type": "TopDownCar2DComponent",
+          "fields": {
+            "acceleration": 520.0,
+            "topSpeed": 460.0,
+            "reverseSpeed": 150.0,
+            "braking": 900.0,
+            "drag": 0.25,
+            "grip": 9.0,
+            "driftGrip": 1.6,
+            "turnRate": 3.4,
+            "turnSpeed": 140.0,
+            "offRoadGrip": 0.6
+          }
+        },
+        {
+          "type": "RaceCar2DComponent",
+          "fields": {
+            "driver": "human",
+            "player": 0,
+            "skill": 1.0,
+            "grid": 0,
+            "carId": "coral",
+            "displayName": "You",
+            "topSpeed": 460.0,
+            "cornerGrip": 300.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Car 1",
+      "parentName": null,
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1329.4880476767505,
+              "y": 561.684157941578,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.023171392958885706
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/cars/car_teal.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "main",
+            "layer": 0,
+            "zOrder": 11,
+            "mapLayer": null
+          }
+        },
+        {
+          "type": "RigidBody2DComponent",
+          "fields": {
+            "bodyType": "dynamic",
+            "mass": 1.0,
+            "layer": 0,
+            "collidesWith": null,
+            "isSensor": false,
+            "friction": 0.1,
+            "restitution": 0.3,
+            "gravityScale": 0.0,
+            "linearDamping": 0.0,
+            "angularDamping": 0.0,
+            "continuousCollision": true,
+            "canSleep": false,
+            "lockRotation": false,
+            "initialVelocity": {
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            "initialAngularVelocity": 0.0,
+            "groupIndex": 0
+          }
+        },
+        {
+          "type": "Collider2DComponent",
+          "fields": {
+            "shape": "box",
+            "size": {
+              "x": 64.0,
+              "y": 34.0
+            },
+            "radius": 32.0,
+            "height": 64.0,
+            "points": [
+              {
+                "dx": -32.0,
+                "dy": -32.0
+              },
+              {
+                "dx": 32.0,
+                "dy": -32.0
+              },
+              {
+                "dx": 32.0,
+                "dy": 32.0
+              },
+              {
+                "dx": -32.0,
+                "dy": 32.0
+              }
+            ],
+            "cornerRadius": 8.0,
+            "thickness": 2.0,
+            "loop": false,
+            "offset": {
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "oneWay": false,
+            "oneWayDirection": "fromAbove",
+            "reflectivity": 0.0,
+            "showDebugOutline": true
+          }
+        },
+        {
+          "type": "TopDownCar2DComponent",
+          "fields": {
+            "acceleration": 520.0,
+            "topSpeed": 460.0,
+            "reverseSpeed": 150.0,
+            "braking": 900.0,
+            "drag": 0.25,
+            "grip": 9.0,
+            "driftGrip": 1.6,
+            "turnRate": 3.4,
+            "turnSpeed": 140.0,
+            "offRoadGrip": 0.6
+          }
+        },
+        {
+          "type": "RaceCar2DComponent",
+          "fields": {
+            "driver": "ai",
+            "player": 0,
+            "skill": 0.92,
+            "grid": 1,
+            "carId": "teal",
+            "displayName": "Teal",
+            "topSpeed": 460.0,
+            "cornerGrip": 300.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Car 2",
+      "parentName": null,
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1229.2245112185656,
+              "y": 475.3457664083552,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.01752304372452356
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/cars/car_gold.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "main",
+            "layer": 0,
+            "zOrder": 12,
+            "mapLayer": null
+          }
+        },
+        {
+          "type": "RigidBody2DComponent",
+          "fields": {
+            "bodyType": "dynamic",
+            "mass": 1.0,
+            "layer": 0,
+            "collidesWith": null,
+            "isSensor": false,
+            "friction": 0.1,
+            "restitution": 0.3,
+            "gravityScale": 0.0,
+            "linearDamping": 0.0,
+            "angularDamping": 0.0,
+            "continuousCollision": true,
+            "canSleep": false,
+            "lockRotation": false,
+            "initialVelocity": {
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            "initialAngularVelocity": 0.0,
+            "groupIndex": 0
+          }
+        },
+        {
+          "type": "Collider2DComponent",
+          "fields": {
+            "shape": "box",
+            "size": {
+              "x": 64.0,
+              "y": 34.0
+            },
+            "radius": 32.0,
+            "height": 64.0,
+            "points": [
+              {
+                "dx": -32.0,
+                "dy": -32.0
+              },
+              {
+                "dx": 32.0,
+                "dy": -32.0
+              },
+              {
+                "dx": 32.0,
+                "dy": 32.0
+              },
+              {
+                "dx": -32.0,
+                "dy": 32.0
+              }
+            ],
+            "cornerRadius": 8.0,
+            "thickness": 2.0,
+            "loop": false,
+            "offset": {
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "oneWay": false,
+            "oneWayDirection": "fromAbove",
+            "reflectivity": 0.0,
+            "showDebugOutline": true
+          }
+        },
+        {
+          "type": "TopDownCar2DComponent",
+          "fields": {
+            "acceleration": 520.0,
+            "topSpeed": 460.0,
+            "reverseSpeed": 150.0,
+            "braking": 900.0,
+            "drag": 0.25,
+            "grip": 9.0,
+            "driftGrip": 1.6,
+            "turnRate": 3.4,
+            "turnSpeed": 140.0,
+            "offRoadGrip": 0.6
+          }
+        },
+        {
+          "type": "RaceCar2DComponent",
+          "fields": {
+            "driver": "ai",
+            "player": 0,
+            "skill": 0.86,
+            "grid": 2,
+            "carId": "gold",
+            "displayName": "Gold",
+            "topSpeed": 460.0,
+            "cornerGrip": 300.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Car 3",
+      "parentName": null,
+      "components": [
+        {
+          "type": "TransformComponent",
+          "fields": {
+            "position": {
+              "x": 1127.5450730059156,
+              "y": 559.3263297274596,
+              "z": 0.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -0.02497289641321549
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        },
+        {
+          "type": "SpriteComponent",
+          "fields": {
+            "spritePath": "assets/sprites/cars/car_violet.png",
+            "atlasPath": "",
+            "region": "",
+            "flipX": false,
+            "flipY": false,
+            "tint": null,
+            "pixelArt": true
+          }
+        },
+        {
+          "type": "LayerComponent",
+          "fields": {
+            "layerId": "main",
+            "layer": 0,
+            "zOrder": 13,
+            "mapLayer": null
+          }
+        },
+        {
+          "type": "RigidBody2DComponent",
+          "fields": {
+            "bodyType": "dynamic",
+            "mass": 1.0,
+            "layer": 0,
+            "collidesWith": null,
+            "isSensor": false,
+            "friction": 0.1,
+            "restitution": 0.3,
+            "gravityScale": 0.0,
+            "linearDamping": 0.0,
+            "angularDamping": 0.0,
+            "continuousCollision": true,
+            "canSleep": false,
+            "lockRotation": false,
+            "initialVelocity": {
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            "initialAngularVelocity": 0.0,
+            "groupIndex": 0
+          }
+        },
+        {
+          "type": "Collider2DComponent",
+          "fields": {
+            "shape": "box",
+            "size": {
+              "x": 64.0,
+              "y": 34.0
+            },
+            "radius": 32.0,
+            "height": 64.0,
+            "points": [
+              {
+                "dx": -32.0,
+                "dy": -32.0
+              },
+              {
+                "dx": 32.0,
+                "dy": -32.0
+              },
+              {
+                "dx": 32.0,
+                "dy": 32.0
+              },
+              {
+                "dx": -32.0,
+                "dy": 32.0
+              }
+            ],
+            "cornerRadius": 8.0,
+            "thickness": 2.0,
+            "loop": false,
+            "offset": {
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            "rotation": 0.0,
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "oneWay": false,
+            "oneWayDirection": "fromAbove",
+            "reflectivity": 0.0,
+            "showDebugOutline": true
+          }
+        },
+        {
+          "type": "TopDownCar2DComponent",
+          "fields": {
+            "acceleration": 520.0,
+            "topSpeed": 460.0,
+            "reverseSpeed": 150.0,
+            "braking": 900.0,
+            "drag": 0.25,
+            "grip": 9.0,
+            "driftGrip": 1.6,
+            "turnRate": 3.4,
+            "turnSpeed": 140.0,
+            "offRoadGrip": 0.6
+          }
+        },
+        {
+          "type": "RaceCar2DComponent",
+          "fields": {
+            "driver": "ai",
+            "player": 0,
+            "skill": 0.8,
+            "grid": 3,
+            "carId": "violet",
+            "displayName": "Violet",
+            "topSpeed": 460.0,
+            "cornerGrip": 300.0
+          }
+        }
+      ]
+    }
+  ]
+}

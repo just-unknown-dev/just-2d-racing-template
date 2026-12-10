@@ -1,0 +1,71 @@
+name: just_2d_racing_template
+description: "A top-down 2D racing game on just_game_engine: four cars, one circuit, laps, a time trial against your own ghost."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  # The Flutter the engine is made for (3.47). pub holds the game to it, so
+  # a plain `flutter pub get` on another Flutter says so; `just upgrade`
+  # moves it.
+  sdk: ^3.12.2
+  flutter: ">=3.47.1 <3.48.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The engine: ECS, scenes, sprites, input (with the on-screen controls),
+  # cameras, audio, and 2D physics on Box2D.
+  just_game_engine: ^2.1.0
+  # The race: top-down cars with tyre grip and drifts, the players' and the
+  # computer's drivers, laps, places, wrong way and respawns, the camera
+  # that leads the car, ghost laps. The game imports only its runtime
+  # library; lib/main_editor.dart also imports its editor.dart.
+  just_racing_kit: ^0.1.0-beta.1
+  # Where the best lap and its ghost are kept between runs.
+  just_storage: ^2.0.0
+
+dev_dependencies:
+  # The editor and its modules are dev dependencies: only the developer
+  # entry point (lib/main_editor.dart, with lib/editor/) imports them, and a
+  # release build leaves out the native plugins only they bring. Nothing
+  # reachable from lib/main.dart imports them (test/release_imports_test.dart),
+  # main_editor.dart is the game outside a debug build, and
+  # tool/check_release_build.dart checks what a release build contains.
+  # Tracks ship as JSON and load through the engine.
+  #
+  # One catch: a package that is only a dev dependency has its own assets
+  # left out of the build, even under `flutter run`. None of these has any.
+
+  # Developer-only scene authoring, with the Asset Store built in: content
+  # it installs lands in packages/{category}/{name}/, editor tools and kits
+  # in plugins/{category}/{name}/, and they register through the generated
+  # lib/editor/store_modules.g.dart and lib/game/store_extensions.g.dart —
+  # see just_store.lock.json.
+  just_game_engine_editor: ^0.2.0
+
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  # The Asset Store's core, for the test that the generated registries match
+  # just_store.lock.json.
+  just_asset_store: ^0.4.0
+
+  # The `just` tool, pinned so everyone runs the same one on this project
+  # (a global `just` hands over to this version), and its game commands
+  # (`just game …`), whose release checks tool/check_release_*.dart use.
+  just_core_cli: ^0.3.0
+  just_game_engine_cli: ^0.3.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sprites/
+    - assets/sprites/cars/
+    - assets/sprites/track/
+    - assets/scenes/
+    - assets/input/
+    - assets/audio/
